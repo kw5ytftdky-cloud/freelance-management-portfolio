@@ -1,0 +1,116 @@
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 2
+ID: 2 | Name: Jason | Email: jason@example.com
+ID: 1 | Name: Mario | Email: mario@example.com
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 3
+Enter client name: Mario
+ID: 1 | Name: Mario | Email: mario@example.com
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 5
+Enter client ID: 1
+Cannot delete a client with existing orders.
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 6
+Enter client ID: 1
+Enter service: Invalid demo
+Enter amount in cents: -1
+Enter amount in cents: Use a positive integer from 1 to 9223372036854775807.
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 10
+Total clients: 2
+Total orders: 3
+Currency: EUR
+Total order value: 160.00
+Average order value: 80.00
+Total received: 90.00
+Remaining balance: 70.00
+----------------------------------------
+Currency: USD
+Total order value: 80.00
+Average order value: 80.00
+Total received: 20.00
+Remaining balance: 60.00
+----------------------------------------
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 11
+Excel report exported successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 12

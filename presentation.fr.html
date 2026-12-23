@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suivi des clients et paiements | Portfolio de projets</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fff;
+  --background: #f7f7f3;
+  --ink: #263d38;
+  --text: #202827;
+  --muted: #596663;
+  --line: #d6ddd8;
+  --green: #2a5b49;
+  --subtle: #edf2eb;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--background); color: var(--text); font: 16px/1.65 Arial, Helvetica, sans-serif; }
+a { color: var(--green); text-underline-offset: 4px; }
+a:focus-visible { outline: 2px solid #347451; outline-offset: 4px; }
+.page { max-width: 1080px; margin: 0 auto; padding: 0 52px 44px; background: var(--paper); }
+.masthead { border-bottom: 1px solid var(--line); display:flex; align-items:center; justify-content:space-between; gap:16px; padding:24px 0; font-size:14px; }
+.masthead strong { font-size:16px; font-weight:600; color:var(--ink); }
+.masthead a { font-size:14px; }
+.hero { display:grid; grid-template-columns: 1.15fr .85fr; gap:48px; align-items:start; padding:62px 0 48px; }
+.eyebrow { color:var(--muted); font-size:14px; margin:0 0 14px; }
+h1,h2 { color:var(--ink); font-family: Georgia, 'Times New Roman', serif; font-weight:500; line-height:1.13; letter-spacing:-.025em; }
+h1 { font-size:clamp(38px, 5vw, 58px); margin:0 0 26px; }
+h2 { font-size:34px; margin:0 0 18px; }
+h3 { font-size:18px; margin:0 0 7px; color:var(--ink); }
+.lede { font-size:19px; line-height:1.65; color:var(--muted); margin:0 0 23px; }
+.primary { display:inline-block; padding:11px 20px; color:white; background:var(--green); text-decoration:none; border-radius:4px; font-weight:600; font-size:15px; }
+.secondary { margin-left:14px; font-size:15px; }
+.report { border:1px solid var(--line); padding:25px 24px; background:#fcfdfb; }
+.report .caption { color:var(--muted); font-size:13px; margin:0; }
+.report h2 { font-family:Arial, Helvetica,sans-serif; font-size:20px; font-weight:600; letter-spacing:0; margin:5px 0 18px; }
+.report dl { margin:0; }
+.report dl div { display:flex; justify-content:space-between; gap:12px; border-top:1px solid var(--line); padding:12px 0; align-items:baseline; }
+.report dt { color:var(--muted); font-size:15px; }
+.report dd { margin:0; font-size:20px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.report .balance { background:var(--subtle); border:0; padding:10px 12px; margin-top:5px; }
+.report .balance dt { color:var(--green); font-weight:600; }
+.report .balance dd { color:var(--green); font-size:26px; font-weight:600; }
+.report p:last-child { margin:13px 0 0; font-size:13px; color:var(--muted); }
+.section { border-top:1px solid var(--line); padding:35px 0; }
+.section-head { display:flex; justify-content:space-between; gap:30px; align-items:baseline; }
+.section-head p { color:var(--muted); margin:0 0 15px; font-size:14px; }
+.steps { list-style:none; margin:20px 0 0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+.steps li { border-top:2px solid var(--line); padding-top:14px; }
+.steps span { display:block; font-size:14px; color:var(--green); margin-bottom:6px; font-weight:600; }
+.steps p { margin:0; color:var(--muted); }
+.table-wrap { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; margin:15px 0 10px; text-align:left; font-variant-numeric:tabular-nums; }
+th,td { border-bottom:1px solid var(--line); padding:12px 13px; vertical-align:top; }
+th { background:var(--subtle); color:var(--ink); font-weight:600; font-size:14px; }
+td { font-size:16px; }
+.num { text-align:right; white-space:nowrap; }
+.note { font-size:14px; color:var(--muted); margin:12px 0 0; }
+.split { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+.split p { margin:0 0 12px; }
+.details { border:1px solid var(--line); padding:21px 24px; }
+details summary { cursor:pointer; font-weight:600; color:var(--ink); }
+details p { color:var(--muted); margin:15px 0 0; }
+footer { border-top:1px solid var(--line); color:var(--muted); font-size:13px; padding:20px 0 0; }
+@media(max-width:720px) { .page { padding:0 22px 30px; } .masthead { padding:18px 0; } .hero { display:block; padding:35px 0; } h1 { font-size:43px; } .report { margin-top:25px; padding:21px; } .steps,.split { grid-template-columns:1fr; gap:22px; } .section-head { display:block; } h2 { font-size:30px; } .section {padding:28px 0;} th,td {padding:10px 8px; font-size:14px;} .secondary { display:block; margin:15px 0 0;} }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+
+</style>
+</head>
+<body><main class="page">
+<header class="masthead"><strong>Portfolio de projets</strong><a href="index.html" lang="en">English version</a></header>
+<section class="hero">
+<div>
+<p class="eyebrow">Projet 13 / Gestion des activités freelance</p>
+<h1>Suivre ses clients, ses services et ses paiements.</h1>
+<p class="lede">Une petite application locale qui rassemble les coordonnées des clients, les commandes et les paiements, puis génère un rapport consultable dans un tableur.</p>
+<a class="primary" href="demo/freelance_report_demo.xlsx" download>Télécharger le rapport d'exemple</a>
+<a class="secondary" href="#exemple">Voir l'exemple</a>
+</div>
+<aside class="report" aria-label="Exemple de rapport financier">
+<p class="caption">Exemple issu d'une démonstration réelle du code</p>
+<h2>Suivi des paiements · EUR</h2>
+<dl>
+<div><dt>Services commandés</dt><dd>160,00 €</dd></div>
+<div><dt>Paiements reçus</dt><dd>90,00 €</dd></div>
+<div class="balance"><dt>Reste à recevoir</dt><dd>70,00 €</dd></div>
+</dl>
+<p>Données fictives, pas les comptes d'un client réel. Cette présentation montre les résultats du programme, pas son interface.</p>
+</aside>
+</section>
+<section class="section">
+<h2>À quoi sert le projet ?</h2>
+<ol class="steps">
+<li><span>01 · Clients</span><h3>Retrouver ses contacts</h3><p>Centraliser noms et e-mails, rechercher ou modifier les informations d'un client.</p></li>
+<li><span>02 · Commandes et paiements</span><h3>Savoir qui a payé</h3><p>Enregistrer les services et paiements confirmés ou en attente, même en plusieurs fois.</p></li>
+<li><span>03 · Rapports</span><h3>Garder une trace claire</h3><p>Exporter un fichier au format Excel, organisé en quatre feuilles, à consulter ou conserver.</p></li>
+</ol>
+</section>
+<section class="section" id="exemple">
+<div class="section-head"><h2>Un exemple concret</h2><p>2 clients fictifs · 3 commandes · 4 paiements</p></div>
+<p>Un client commande une automatisation de tableur à 100 €. Le second commande une extraction de données PDF à 60 € et un service distinct de nettoyage de données à 80 $. Deux paiements en euros, pour un total de 90 €, sont confirmés. Un paiement de 9 € en attente reste exclu des encaissements.</p>
+<div class="table-wrap"><table aria-label="Exemple de bilan financier"><thead><tr><th>Devise</th><th class="num">Commandé</th><th class="num">Reçu</th><th class="num">Reste</th></tr></thead><tbody><tr><td>EUR</td><td class="num">160,00 €</td><td class="num">90,00 €</td><td class="num">70,00 €</td></tr><tr><td>USD</td><td class="num">80,00 $</td><td class="num">20,00 $</td><td class="num">60,00 $</td></tr></tbody></table></div>
+<p class="note">Les euros et les dollars restent séparés. Le programme ne convertit pas les devises et ne traite aucun paiement réel.</p>
+</section>
+<section class="section split">
+<div><h2>Un projet testé</h2><p>Le programme local a été testé avec des données fictives sous Windows 11 et Linux. Les neuf tests automatisés ont réussi sur les deux systèmes. Les quatre feuilles du rapport et leurs valeurs ont été relues et vérifiées.</p><p><a href="VALIDATION.md">Voir le rapport de validation</a> · <a href="demo/tests-linux.txt">Lire les résultats bruts</a></p></div>
+<div><h2>Pour un client</h2><p>Un outil adaptable aux champs et aux règles de suivi convenus, avec des rapports clairs et des contrôles de saisie.</p><p>Le projet actuel fonctionne en ligne de commande. Ce n'est pas une application web hébergée ni un logiciel de comptabilité.</p><p><a href="DEMO.md">Voir la démonstration détaillée</a></p></div>
+</section>
+<section class="section"><div class="details"><details><summary>Détails techniques et limites</summary><p>Python, SQLite et openpyxl. Aucune API externe ni connexion de paiement dans la démo. Les commandes annulées restent incluses dans les totaux et un trop-perçu peut générer un solde négatif : ces règles doivent être discutées avant une utilisation réelle. Le format des e-mails, les droits d'accès, les sauvegardes, l'accès multiutilisateur et l'ouverture native dans Microsoft Excel ne sont pas validés. Le code est conservé séparément.</p><p><a href="ARCHITECTURE.md">Architecture logicielle</a> · <a href="VALIDATION.md">Couverture des tests et limites</a></p></details></div></section>
+<footer>Tous les exemples sont fictifs. <a href="https://github.com/kw5ytftdky-cloud">Profil GitHub</a></footer>
+</main></body></html>

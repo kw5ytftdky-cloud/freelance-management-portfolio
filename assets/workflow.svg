@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="420" viewBox="0 0 1320 420" role="img" aria-labelledby="title desc">
+<title id="title">P13 application architecture</title><desc id="desc">The terminal menu sends operations to client, order and payment modules. Shared validation checks inputs before SQLite storage. Reporting reads the database and produces terminal financial statistics and an Excel workbook.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#2a5b49"/></marker></defs>
+<rect width="1320" height="420" rx="18" fill="#ffffff"/>
+<g font-family="Arial, sans-serif">
+<text x="42" y="46" font-size="18" font-weight="bold" fill="#2a5b49">LOCAL APPLICATION · DATA FLOW</text>
+<text x="42" y="84" font-size="30" font-weight="bold" fill="#263d38">Menu, validation, storage and reporting</text>
+<g stroke="#d6ddd8" stroke-width="2" fill="#fafbf8">
+<rect x="42" y="129" width="198" height="126" rx="12"/><rect x="285" y="129" width="224" height="126" rx="12"/><rect x="554" y="129" width="192" height="126" rx="12"/><rect x="791" y="129" width="180" height="126" rx="12"/><rect x="1016" y="129" width="262" height="126" rx="12"/>
+<rect x="791" y="298" width="487" height="77" rx="12"/>
+</g>
+<g fill="#263d38" font-size="23" font-weight="bold">
+<text x="62" y="165">CLI menu</text><text x="305" y="165">Operations</text><text x="574" y="165">Validators</text><text x="811" y="165">SQLite</text><text x="1036" y="165">Reports</text>
+</g>
+<g fill="#596663" font-size="18">
+<text x="62" y="198">main.py</text><text x="62" y="222">User selection</text>
+<text x="305" y="195">Clients · Orders</text><text x="305" y="220">Payments</text>
+<text x="574" y="195">Shared checks</text><text x="574" y="220">Normalize inputs</text>
+<text x="811" y="195">3 linked tables</text><text x="811" y="220">Local database</text>
+<text x="1036" y="195">Group by currency</text><text x="1036" y="220">Paid sums · balances</text>
+<text x="812" y="328" fill="#2a5b49" font-weight="bold">Terminal summary + 4-sheet Excel export</text><text x="812" y="353">Same statistics calculation, two output formats</text>
+</g>
+<g stroke="#2a5b49" stroke-width="3" marker-end="url(#arrow)" fill="none">
+<path d="M240 192H280"/><path d="M509 192H549"/><path d="M746 192H786"/><path d="M971 192H1011"/><path d="M1147 255V293"/>
+</g>
+<text x="42" y="342" fill="#596663" font-size="17">Illustration of the implemented modules; not a GUI screenshot.</text>
+</g></svg>

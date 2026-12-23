@@ -1,0 +1,14 @@
+test_calendar (test_validation.Inputs.test_calendar) ... ok
+test_integer (test_validation.Inputs.test_integer) ... ok
+test_required (test_validation.Inputs.test_required) ... ok
+test_status (test_validation.Inputs.test_status) ... ok
+test_legacy_and_overpayment (test_validation.Storage.test_legacy_and_overpayment) ... ok
+test_orphans (test_validation.Storage.test_orphans) ... ok
+test_empty (test_menu.Menu.test_empty) ... ok
+test_full (test_menu.Menu.test_full) ... ok
+test_rejections (test_menu.Menu.test_rejections) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.102s
+
+OK

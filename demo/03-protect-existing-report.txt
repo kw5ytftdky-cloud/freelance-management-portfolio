@@ -1,0 +1,27 @@
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 11
+Rename the existing freelance_report.xlsx and try again.
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 12

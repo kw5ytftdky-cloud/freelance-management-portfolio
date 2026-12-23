@@ -1,0 +1,177 @@
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 1
+Enter client name: Mario
+Enter client email: mario@example.com
+Client added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 1
+Enter client name: Jason
+Enter client email: jason@example.com
+Client added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 6
+Enter client ID: 1
+Enter service: Spreadsheet automation
+Enter amount in cents: 10000
+Enter currency (EUR, USD): eur
+Enter order status (Open, Completed, Cancelled, Canceled): Open
+Enter order date (YYYY-MM-DD): 2026-12-01
+Order added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 6
+Enter client ID: 2
+Enter service: PDF data extraction
+Enter amount in cents: 6000
+Enter currency (EUR, USD): EUR
+Enter order status (Open, Completed, Cancelled, Canceled): Open
+Enter order date (YYYY-MM-DD): 2026-12-01
+Order added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 6
+Enter client ID: 2
+Enter service: Data cleaning
+Enter amount in cents: 8000
+Enter currency (EUR, USD): USD
+Enter order status (Open, Completed, Cancelled, Canceled): Open
+Enter order date (YYYY-MM-DD): 2026-12-02
+Order added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 8
+Enter order ID: 1
+Enter payment in cents: 5000
+Enter payment date (YYYY-MM-DD): 2026-12-03
+Enter payment status (Paid, Pending, Failed):  paid 
+Payment added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 8
+Enter order ID: 1
+Enter payment in cents: 4000
+Enter payment date (YYYY-MM-DD): 2026-12-04
+Enter payment status (Paid, Pending, Failed): Paid
+Payment added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 8
+Enter order ID: 2
+Enter payment in cents: 900
+Enter payment date (YYYY-MM-DD): 2026-12-05
+Enter payment status (Paid, Pending, Failed): Pending
+Payment added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 8
+Enter order ID: 3
+Enter payment in cents: 2000
+Enter payment date (YYYY-MM-DD): 2026-12-06
+Enter payment status (Paid, Pending, Failed): PAID
+Payment added successfully!
+1. Add a client
+2. Display all clients
+3. Search for a client
+4. Update a client
+5. Delete a client
+6. Add an order
+7. Display all orders
+8. Add a payment
+9. Display all payments
+10. Financial statistics
+11. Export to Excel
+12. Exit
+Enter your choice: 12

@@ -1,0 +1,117 @@
+{
+  "Clients": [
+    [
+      "id",
+      "name",
+      "email"
+    ],
+    [
+      1,
+      "Mario",
+      "mario@example.com"
+    ],
+    [
+      2,
+      "Jason",
+      "jason@example.com"
+    ]
+  ],
+  "Orders": [
+    [
+      "id",
+      "client_id",
+      "service",
+      "amount_cents",
+      "currency",
+      "status",
+      "order_date"
+    ],
+    [
+      1,
+      1,
+      "Spreadsheet automation",
+      10000,
+      "EUR",
+      "Open",
+      "2026-12-01"
+    ],
+    [
+      2,
+      2,
+      "PDF data extraction",
+      6000,
+      "EUR",
+      "Open",
+      "2026-12-01"
+    ],
+    [
+      3,
+      2,
+      "Data cleaning",
+      8000,
+      "USD",
+      "Open",
+      "2026-12-02"
+    ]
+  ],
+  "Payments": [
+    [
+      "id",
+      "order_id",
+      "amount_cents",
+      "payment_date",
+      "payment_status"
+    ],
+    [
+      1,
+      1,
+      5000,
+      "2026-12-03",
+      "Paid"
+    ],
+    [
+      2,
+      1,
+      4000,
+      "2026-12-04",
+      "Paid"
+    ],
+    [
+      3,
+      2,
+      900,
+      "2026-12-05",
+      "Pending"
+    ],
+    [
+      4,
+      3,
+      2000,
+      "2026-12-06",
+      "Paid"
+    ]
+  ],
+  "Financial Statistics": [
+    [
+      "Currency",
+      "Total order value (cents)",
+      "Average order value (cents)",
+      "Received (cents)",
+      "Remaining balance (cents)"
+    ],
+    [
+      "EUR",
+      16000,
+      8000,
+      9000,
+      7000
+    ],
+    [
+      "USD",
+      8000,
+      8000,
+      2000,
+      6000
+    ]
+  ]
+}
